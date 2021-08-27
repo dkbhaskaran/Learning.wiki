@@ -1,6 +1,6 @@
 Welcome to the Learning wiki!
 # Object Oriented Language 
-1. These can reduce/limit the affect of changes in the code.
+1. These can reduce/limit the effect of changes in the code.
 2. Allow separations of concerns e.g. Algorithms can be de-entangled with OS details.
 
 
@@ -37,7 +37,7 @@ class Shoe(Card):
 ```
 
 We have some problems like 
-* Mixed Resposibilities : The class *Card* has methond *points* which calculates the value in a certain way. If the Game is changed or a new game has to be supported the *points* computation will need to change. 
+* Mixed Responsibilities : The class *Card* has method *points* which calculates the value in a certain way. If the Game is changed or a new game has to be supported the *points* computation will need to change. 
 * Missing Responsibilities : For a Black Jack game where the total is computed is not known.
 * Limited reuse pottential : Cannot reuse for some other game like poker.
 * Not substitutable : Card class cannot be substitued with another class (let say called) Deck.
@@ -135,9 +135,9 @@ If there is incompatibility then
 
 #### Liskov substitution applies only upwards to superclass to any sibling of the superclass in a complex heirarchy.
 
-#### If the constructor of an derived class is different from that of the base class, it will not allow the derived class to be used in place of base class. A way to work around is to use default parameter in constructor.
+#### If the constructor of an derived class is different from that of the base class, it will not allow the derived class to be used in place of base class. A way to workaround is to use default parameter in constructor.
 
-#### There should be almost never be a use case to use isinstance (dynamic_cast). But this is not a perfect world so it will be needed when
+#### There should almost never be a use case to use isinstance (dynamic_cast). But this is not a perfect world so it will be needed when
 
 1. Type assertions for validation.
 2. When used in comparison and in arithmetic.
@@ -202,8 +202,8 @@ struct GoogleCloud : public Cloud {
 };
 ```
 
-### Single reposponsibility Principle
-A class should have a single reposponsibility. Consider an example
+### Single responsibility Principle
+A class should have a single responsibility. Consider an example
 ```
 const string Prefix = "user-";
 
@@ -220,10 +220,10 @@ struct UserManager {
 ```
 
 Problems here are 
-1. The formatting of user name is done within usermanager.
+1. The formatting of a user name is done within usermanager.
 2. The handling of DB directly. 
 
-To resolve the problems it better to have 3 classes
+To resolve the problems it is better to have 3 classes
 1. Database manager.
 2. Username formatter.
 3. UserManager
